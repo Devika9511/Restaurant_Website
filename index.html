@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-container container">
+      <input type="checkbox" />
+      <div class="hamburger-lines">
+        <span class="line line1"></span>
+        <span class="line line2"></span>
+        <span class="line line3"></span>
+      </div>
+      <ul class="menu-items">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#food">Category</a></li>
+        <li><a href="#food-menu">Menu</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <h1 class="logo">Foodies</h1>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="showcase-area" id="home">
+    <div class="showcase-container">
+      <h1 class="main-title">Fresh Food, Better Living.</h1>
+      <p>EEnjoy wholesome meals made with care</p>
+      <a href="#food-menu" class="btn btn-primary">Menu</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-wrapper container">
+      <div class="about-text">
+        <p class="small">About Us</p>
+        <h2>Crafting fresh, flavorful meals with care and creativity.</h2>
+        <p>We focus on high-quality ingredients, balanced recipes, and delivering a satisfying dining experience every time.</p>
+      </div>
+      <div class="about-img">
+        <img src="https://plus.unsplash.com/premium_photo-1673108852141-e8c3c22a4a22?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Zm9vZHxlbnwwfHwwfHx8MA%3D%3D" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD CATEGORY -->
+  <section id="food">
+    <h2>Food Types</h2>
+    <div class="food-container container">
+      <div class="img-container">
+        <img src="https://media.istockphoto.com/id/1158623408/photo/indian-hindu-veg-thali-food-platter-selective-focus.webp?a=1&b=1&s=612x612&w=0&k=20&c=WOCrpfQJRlyY9W84K4iAaIfJVCWbIs_UroFYKK9y1Qg=" />
+        <div class="img-content">
+          <h3>Veg</h3>
+        </div>
+      </div>
+      <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2hpY2tlbiUyMGJpcnlhbml8ZW58MHx8MHx8fDA%3D" />
+        <div class="img-content">
+          <h3>Non-Veg</h3>
+        </div>
+      </div>
+      <div class="img-container">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZGVzc2VydHN8ZW58MHx8MHx8fDA%3D" />
+        <div class="img-content">
+          <h3>Desserts</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOD MENU -->
+  <section id="food-menu">
+    <h2 class="food-menu-heading">Food Menu</h2>
+    <div class="food-menu-container container">
+
+      <div class="food-menu-item">
+        <img src="https://images.unsplash.com/photo-1712652080841-9e480a2c43ec?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8RGVsaWNpb3VzJTIwY2hlZXN5JTIwcGl6emF8ZW58MHx8MHx8fDA%3D" />
+        <div class="food-description">
+          <h2 class="font-title">Pizza</h2>
+          <p>Delicious cheesy pizza</p>
+          <p class="food-price">Price: ₹250</p>
+        </div>
+      </div>
+
+      <div class="food-menu-item">
+        <img src="https://plus.unsplash.com/premium_photo-1675252369719-dd52bc69c3df?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8YnVyZ2VyfGVufDB8fDB8fHww" />
+        <div class="food-description">
+          <h2 class="font-title">Burger</h2>
+          <p>Juicy grilled burger</p>
+          <p class="food-price">Price: ₹180</p>
+        </div>
+      </div>
+
+      <div class="food-menu-item">
+        <img src="https://plus.unsplash.com/premium_photo-1700397822125-d4c9e944c17e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fENyZWFteSUyMEl0YWxpYW4lMjBwYXN0YXxlbnwwfHwwfHx8MA%3D%3D" />
+        <div class="food-description">
+          <h2 class="font-title">Pasta</h2>
+          <p>Creamy Italian pasta</p>
+          <p class="food-price">Price: ₹220</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2 class="testimonial-title">What Our Customers Say</h2>
+    <div class="testimonial-container container">
+
+      <div class="testimonial-box">
+        <div class="customer-photo">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" />
+        </div>
+        <p class="testimonial-text">Amazing food!</p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="customer-photo">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" />
+        </div>
+        <p class="testimonial-text">Loved the taste.</p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="customer-photo">
+          <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80" />
+        </div>
+        <p class="testimonial-text">Best restaurant!</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-container container">
+      <div class="contact-img">
+        <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80" />
+      </div>
+      <div class="form-container">
+        <h2>Contact Us</h2>
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="Email" />
+        <textarea placeholder="Message"></textarea>
+        <a href="#" class="btn btn-primary">Submit</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <h2>Restaurant Website © 2025</h2>
+  </footer>
+
+</body>
+</html>
